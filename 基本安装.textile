@@ -1,7 +1,7 @@
 本笔记以Ubuntu为例
 
 服务器结构包括两部分，server和server-data
-
+====安装====
 * 创建一个新目录（如 <code>mkdir /root/myserver/server</code>）
 * 从[https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/ artifacts server]下载（建议最新）版本的server数据。每一项是一个新的版本（注意看日期），点进去然后选择下载fx.tar.xz，获得它的地址。然后到/root/myserver/server下，使用命令<code>wget “刚才的地址”</code>下载。
 * 解压缩该文件（<code>tar xf fx.tar.xz</code>），你需要系统有xz，在ubuntu上是xz-utils。
@@ -10,6 +10,10 @@
 * 在数据目录里创建文件server.cfg（<code>touch server.cfg</code>），到[https://keymaster.fivem.net/]申请一个key，填写到key项。切记先做这步，否则直接测试执行会出现段错误。
 * 在数据目录server-data里（切记）执行命令<code>bash /root/myserver/server/run.sh +exec server.cfg</code>，然后你在客户端里应该就可以搜索到你的服务器，如果不行，请重启一下服务器（我是说linux）再重试。
 
+====建议====
+建议在screen命令状态下运行，然后你可以在ssh上直接关闭窗口。
+
+====范例====
 server.cfg范例如下
 
 bq. 
