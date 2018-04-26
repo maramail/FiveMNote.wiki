@@ -67,6 +67,6 @@ add_principal identifier.steam:110000112345678 group.admin # add the admin to th
 # server slots limit (must be between 1 and 32)
 sv_maxclients 32
 #
-# 服务器许可证 (可从 https://keymaster.fivem.net 申请，不要单书名号)
-sv_licenseKey <your key here>
+# 服务器许可证(可从https://keymaster.fivem.net获取)
+sv_licenseKey xdddddddddddd
 
