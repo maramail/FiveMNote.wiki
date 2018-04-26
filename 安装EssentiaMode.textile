@@ -5,3 +5,4 @@ EssentiaMode是拥有内建资金和权限的基础资源，它自己不会做�
 * 下载地址：<http://kanersps.pw/files/essential5.zip>
 * 文档地址：<https://docs.essentialmode.com/>
 
+==安装==
