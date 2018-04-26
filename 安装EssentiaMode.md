@@ -1,6 +1,6 @@
 论坛项目地址 <https://forum.fivem.net/t/release-essentialmode-base/3665>
 
-EssentiaMode is a base resource which has money and permissions built in. EssentialMode itself will not do anything of use. This can be used to easily create resources that have to communicate with eachother. This package also contains one addon called: “es_admin”, which adds admin commands to your server.
+EssentiaMode是拥有内建资金和权限的基础资源，它自己不会做任何事情，而是提供与其它插件通讯的资源。这个插件也包含一个名为es_admin的附加组件，向服务器提供管理员命令。
 
 * 下载地址：<http://kanersps.pw/files/essential5.zip>
 * 文档地址：<https://docs.essentialmode.com/>
