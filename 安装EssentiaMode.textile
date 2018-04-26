@@ -1,4 +1,5 @@
 论坛项目地址 <https://forum.fivem.net/t/release-essentialmode-base/3665>
+MySQL Async Library 论坛项目地址<https://forum.fivem.net/t/release-mysql-async-library-v2-1-1-fxserver/21881>
 
 EssentiaMode是拥有内建资金和权限的基础资源，它自己不会做任何事情，而是提供与其它插件通讯的资源。这个插件也包含一个名为es_admin的附加组件，向服务器提供管理员命令。
 
@@ -6,3 +7,6 @@ EssentiaMode是拥有内建资金和权限的基础资源，它自己不会做�
 * 文档地址：<https://docs.essentialmode.com/>
 
 ==安装==
+EssentiaMode默认使用couchdb，但我建议使用mysql取代它。使用mysql需要两个插件：MySQL Async Library和esplugin_mysql。而且我们需要确保MySQL Async Library正常运行。
+
+解压缩EssentiaMode压缩包，得到essentialmode和es_admin2两个文件夹，将他们上传到/server-data/resources下。
