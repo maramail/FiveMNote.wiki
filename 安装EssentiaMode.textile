@@ -9,7 +9,11 @@ EssentiaMode是拥有内建资金和权限的基础资源，它自己不会做�
 ==安装==
 EssentiaMode默认使用couchdb，但我建议使用mysql取代它。使用mysql需要两个插件：MySQL Async Library和esplugin_mysql。而且我们需要先确保MySQL Async Library正常运行。
 
-下载mysql-async并上传到/server-data/resources下，确保目录名为mysql-async，在服务器配置文件加入以下内容。<pre><code>start mysql-async</code></pre>建议重启服务器看看有没有问题。
+解压缩EssentiaMode压缩包，得到essentialmode和es_admin2两个文件夹，将他们上传到/server-data/resources下。
+
+
+下载mysql-async并上传到/server-data/resources下，确保目录名为mysql-async，在服务器配置文件加入以下内容。<pre><code>start mysql-async</code></pre>建议重启服务器看看有没有问题。然后在顶部加入这句：<pre><code> set mysql_connection_string "server=127.0.0.1;database=essentialmode;userid=root;password=YourPassword"
+</code></pre>
 
 
 
