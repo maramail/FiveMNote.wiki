@@ -11,7 +11,7 @@ EssentiaMode默认使用couchdb，但我建议使用mysql取代它。使用mysql
 
 
 ==安装mysql-async==
-下载mysql-async并上传到/server-data/resources下，确保目录名为mysql-async，在服务器配置文件加入以下内容。<pre><code>start mysql-async</code></pre>建议重启服务器看看有没有问题。然后在顶部加入这句（请自行修改数据库名、用户名、密码）：<pre><code> set mysql_connection_string "server=127.0.0.1;database=essentialmode;userid=root;password=YourPassword"
+下载mysql-async并上传到/server-data/resources下，确保目录名为mysql-async。然后在服务器配置文件顶部加入这句（请自行修改数据库名、用户名、密码）：<pre><code> set mysql_connection_string "server=127.0.0.1;database=essentialmode;userid=root;password=YourPassword"
 </code></pre>。并在下面加入：<pre><code>start mysql-async</code></pre>
 
 要使用fivem-mysql-async，我们需要在每个需要使用此插件的插件的__resource文件里注明<pre><code>server_script '@mysql-async/lib/MySQL.lua'</code></pre>，我观察到esplugin_mysql已自带这句。重启一下服务器看看执行是否正常，然后继续下一步。
