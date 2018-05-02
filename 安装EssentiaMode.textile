@@ -11,7 +11,7 @@ EssentiaMode是拥有内建资金和权限的基础资源，它自己不会做�
 EssentiaMode默认使用couchdb，但我建议使用mysql取代它。使用mysql需要两个插件：MySQL Async Library和esplugin_mysql。而且我们需要先确保MySQL Async Library正常运行。
 
 下载mysql-async并上传到/server-data/resources下，确保目录名为mysql-async。然后在服务器配置文件顶部加入这句（请自行修改数据库名、用户名、密码）：<pre><code> set mysql_connection_string "server=127.0.0.1;database=essentialmode;userid=root;password=YourPassword"
-</code></pre>。并在下面加入：<pre><code>start mysql-async</code></pre>
+</code></pre>。并在下面加入：<pre><code>start mysql-async</code></pre><pre><code>esplugin_mysql</code></pre>
 
 要使用fivem-mysql-async，我们需要在每个需要使用此插件的插件的__resource文件里注明<pre><code>server_script '@mysql-async/lib/MySQL.lua'</code></pre>，我观察到esplugin_mysql已自带这句。重启一下服务器看看执行是否正常，然后继续下一步。
 
@@ -25,3 +25,26 @@ EssentiaMode默认使用couchdb，但我建议使用mysql取代它。使用mysql
 <pre><code>set es_enableCustomData 1</code></pre>
 <pre><code>start essentialmode</code></pre>
 <pre><code>start es_admin2</code></pre>
+
+然后重启服务器。
+
+==配置文件范例==
+<pre><code>
+set es_enableCustomData 1
+set mysql_connection_string "server=127.0.0.1;database=essentialmode;userid=root;password=PASSWORD"
+
+# Initialize System Main Files
+start mapmanager
+start chat
+start spawnmanager
+start fivem
+start hardcap
+start rconlog
+start scoreboard
+
+# Starting Mysql-async
+start mysql-async
+start essentialmode
+start esplugin_mysql
+start es_admin2
+</code></pre>
