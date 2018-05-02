@@ -33,7 +33,6 @@ EssentiaMode默认使用couchdb，但我建议使用mysql取代它。使用mysql
 set es_enableCustomData 1
 set mysql_connection_string "server=127.0.0.1;database=essentialmode;userid=root;password=PASSWORD"
 
-# Initialize System Main Files
 start mapmanager
 start chat
 start spawnmanager
@@ -42,7 +41,6 @@ start hardcap
 start rconlog
 start scoreboard
 
-# Starting Mysql-async
 start mysql-async
 start essentialmode
 start esplugin_mysql
