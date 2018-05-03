@@ -1,6 +1,7 @@
-这里是FiveM的学习笔记。合作咨询请加群648092128
+这里是FiveM的学习笔记。合作咨询请加群648092128。本文以ubuntu系统为准，windows请自行转换
 
 * [[基本安装]]
 * [[安装FiveM Installer]]
 * [[安装EssentiaMode]]
 * [[安装ESX]]
+* [[阶段小结]]
