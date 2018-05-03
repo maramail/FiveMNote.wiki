@@ -59,6 +59,7 @@ fvm install esx-org/async
 ```
 start baseevents
 
+start async
 start mysql-async
 start essentialmode
 start esplugin_mysql
