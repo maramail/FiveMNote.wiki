@@ -1,0 +1,8 @@
+github地址 https://github.com/qlaffont/fvm-installer
+
+在继续之前，我们先安装FiveM Installer。这是一个便于安装FiveM组件的小工具。
+
+安装命令如下<pre><code>npm install -g fvm-installer</code></pre>
+
+这个工具必须在fx服务器目录执行，且必须配有resources目录（前面步骤已创建）安装命令范例<pre><code>fvm install --save --folder=essential esx-org/es_extended</code></pre>选项<pre><code>--save You can use --save option for (install/update/delete) to save installed script in scripts.json
+--folder=<folder_name> You can use --folder option for (install) to save installed script in dedicated folder.</code></pre>
