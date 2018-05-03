@@ -1,1 +1,1 @@
-[[FiveMNote首页|返回首页]]
+[[返回首页|FiveMNote首页]]
