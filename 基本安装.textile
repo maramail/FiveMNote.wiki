@@ -12,7 +12,7 @@
 * 在数据目录里创建文件server.cfg（<code>touch server.cfg</code>），到[https://keymaster.fivem.net/]申请一个key，填写到key项。切记先做这步，否则直接测试执行会出现段错误。
 * 在数据目录server-data里（切记）执行命令<code>bash /root/myserver/server/run.sh +exec server.cfg</code>，然后你在客户端里应该就可以搜索到你的服务器，如果不行，请重启一下服务器（我是说linux）再重试。
 
-==建议==
+==强烈建议==
 
 建议在screen命令状态下运行，然后你可以在ssh上直接关闭窗口，让它在后台运行。
 
