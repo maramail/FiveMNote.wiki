@@ -6,7 +6,7 @@ EssentiaMode是拥有内建资金和权限的基础资源，它自己不会做�
 * 下载地址：<pre><code>http://kanersps.pw/files/essential5.zip</code></pre>
 * 文档地址：<pre><code>https://docs.essentialmode.com/</code></pre>
 
-==安装MySQL Async Library==
+**安装MySQL Async Library**
 
 EssentiaMode默认使用couchdb，但我建议使用mysql取代它。使用mysql需要两个插件：MySQL Async Library和esplugin_mysql。而且我们需要先确保MySQL Async Library正常运行。
 
@@ -21,7 +21,7 @@ fvm install esx-org/async
 
 要使用fivem-mysql-async，我们需要在每个需要使用此插件的插件的__resource文件里注明<pre><code>server_script '@mysql-async/lib/MySQL.lua'</code></pre>，我观察到esplugin_mysql已自带这句。重启一下服务器看看执行是否正常，然后继续下一步。
 
-==安装EssentiaMode==
+**安装EssentiaMode**
 
 解压缩EssentiaMode压缩包，得到essentialmode和es_admin2两个文件夹，将他们上传到/server-data/resources下（目录名不得更改，除非你知道怎样改源码）。
 
@@ -34,7 +34,7 @@ fvm install esx-org/async
 
 然后重启服务器。
 
-==配置文件范例==
+**配置文件范例**
 <pre><code>
 set es_enableCustomData 1
 set mysql_connection_string "server=127.0.0.1;database=essentialmode;userid=root;password=PASSWORD"
