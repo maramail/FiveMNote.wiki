@@ -1,3 +1,46 @@
 项目地址 https://github.com/ESX-Org/es_extended
 
 论坛地址 https://forum.fivem.net/t/release-esx-base/39881
+
+es_extended是基于EssentialMode的扩展，它提供一系列的基础服务器功能
+
+它需要如下组件
+
+# Base events
+# mysql-async
+# EssentialMode (包括es_admin2)
+# esplugin_mysql
+# async
+
+**下载和安装**
+
+**1) 使用fvm(https://github.com/qlaffont/fvm-installer)**
+
+```
+fvm install --save --folder=essential esx-org/es_extended
+fvm install --save --folder=esx esx-org/esx_menu_default
+fvm install --save --folder=esx esx-org/esx_menu_dialog
+fvm install --save --folder=esx esx-org/esx_menu_list
+
+```
+
+**2) 手工下载**
+
+- Download https://github.com/ESX-Org/es_extended/releases/latest
+- Put it in the resource/[essential] directory
+- Download https://github.com/ESX-Org/esx_menu_default/releases/latest
+- Put it in the resource/[esx]/[ui] directory
+- Download https://github.com/ESX-Org/esx_menu_dialog/releases/latest
+- Put it in the resource/[esx]/[ui] directory
+- Download https://github.com/ESX-Org/esx_menu_list/releases/latest
+- Put it in the resource/[esx]/[ui] directory
+
+**3) 使用git**
+
+```
+cd resources
+git clone https://github.com/ESX-Org/es_extended [essential]/es_extended
+git clone https://github.com/ESX-Org/esx_menu_default [esx]/[ui]/esx_menu_default
+git clone https://github.com/ESX-Org/esx_menu_dialog [esx]/[ui]/esx_menu_dialog
+git clone https://github.com/ESX-Org/esx_menu_list [esx]/[ui]/esx_menu_list
+```
