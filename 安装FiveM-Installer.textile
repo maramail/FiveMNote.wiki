@@ -1,6 +1,6 @@
 github地址 https://github.com/qlaffont/fvm-installer
 
-在继续之前，我们先安装FiveM Installer。这是一个便于安装FiveM组件的小工具。
+在继续之前，我们先安装FiveM Installer。这是一个便于安装升级管理FiveM组件的小工具。
 
 安装命令如下<pre><code>npm install -g fvm-installer</code></pre>初次执行需要执行<pre><code>fvm init</code></pre>它会要求你输入服务器信息，请自行填写。
 
