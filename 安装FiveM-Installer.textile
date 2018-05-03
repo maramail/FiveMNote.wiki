@@ -2,7 +2,7 @@ github地址 https://github.com/qlaffont/fvm-installer
 
 在继续之前，我们先安装FiveM Installer。这是一个便于安装FiveM组件的小工具。
 
-安装命令如下<pre><code>npm install -g fvm-installer</code></pre>初次执行需要执行<pre><code>fvm init</code></pre>
+安装命令如下<pre><code>npm install -g fvm-installer</code></pre>初次执行需要执行<pre><code>fvm init</code></pre>它会要求你输入服务器信息，请自行填写。
 
 这个工具必须在fx服务器目录下的/server-data执行，且必须配有resources目录（前面步骤已创建）。安装命令范例<pre><code>fvm install --save --folder=essential esx-org/es_extended</code></pre>升级<pre><code>fvm update</code></pre><pre><code>fvm update fivemtools/ft_ui</code></pre>卸载<pre><code>fvm remove fivemtools/ft_ui</code></pre>
 
