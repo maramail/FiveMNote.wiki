@@ -3,3 +3,4 @@
 * [[基本安装]]
 * [[安装EssentiaMode]]
 * [[安装ESX]]
+* [[安装FiveM Installer]]
