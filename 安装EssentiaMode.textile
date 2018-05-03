@@ -10,6 +10,12 @@ EssentiaMode是拥有内建资金和权限的基础资源，它自己不会做�
 
 EssentiaMode默认使用couchdb，但我建议使用mysql取代它。使用mysql需要两个插件：MySQL Async Library和esplugin_mysql。而且我们需要先确保MySQL Async Library正常运行。
 
+我们先安装async（https://github.com/ESX-Org/async/），下载后将文件保存在/resources下的async目录，或直接用fvm安装。
+
+```
+fvm install esx-org/async
+```
+
 下载mysql-async并上传到/server-data/resources下，确保目录名为mysql-async。然后在服务器配置文件顶部加入这句（请自行修改数据库名、用户名、密码）：<pre><code> set mysql_connection_string "server=127.0.0.1;database=essentialmode;userid=root;password=YourPassword"
 </code></pre>。并在下面加入：<pre><code>start mysql-async</code></pre><pre><code>esplugin_mysql</code></pre>
 
@@ -41,6 +47,7 @@ start hardcap
 start rconlog
 start scoreboard
 
+start async
 start mysql-async
 start essentialmode
 start esplugin_mysql
