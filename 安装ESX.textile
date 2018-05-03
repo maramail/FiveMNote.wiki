@@ -4,7 +4,7 @@
 
 es_extended是基于EssentialMode的扩展，它提供一系列的基础服务器功能
 
-它需要如下组件
+**组件需求**
 
 # Base events
 # mysql-async
