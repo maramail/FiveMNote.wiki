@@ -45,12 +45,6 @@ git clone https://github.com/ESX-Org/esx_menu_dialog [esx]/[ui]/esx_menu_dialog
 git clone https://github.com/ESX-Org/esx_menu_list [esx]/[ui]/esx_menu_list
 ```
 
-并请注意，原教程没有提示要安装async（不是mysql-async），建议顺便安装async（https://github.com/ESX-Org/async/）
-
-```
-fvm install esx-org/async
-
-```
 
 **安装**
 
