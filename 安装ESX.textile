@@ -12,7 +12,7 @@ es_extended是基于EssentialMode的扩展，它提供一系列的基础服务�
 # esplugin_mysql
 # async
 
-**下载和安装**
+**下载**
 
 **1) 使用fvm(https://github.com/qlaffont/fvm-installer)**
 
@@ -44,3 +44,24 @@ git clone https://github.com/ESX-Org/esx_menu_default [esx]/[ui]/esx_menu_defaul
 git clone https://github.com/ESX-Org/esx_menu_dialog [esx]/[ui]/esx_menu_dialog
 git clone https://github.com/ESX-Org/esx_menu_list [esx]/[ui]/esx_menu_list
 ```
+
+**安装**
+
+把项目文件中的es_extended.sql，然后修改服务器设置文件`server.cfg`类似以下内容。
+
+```
+start baseevents
+
+start mysql-async
+start essentialmode
+start esplugin_mysql
+start es_admin2
+
+start es_extended
+
+start esx_menu_default
+start esx_menu_list
+start esx_menu_dialog
+```
+
+注意列表顺序，因为部分功能必须先行运行。
