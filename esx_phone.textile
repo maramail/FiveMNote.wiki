@@ -1,0 +1,5 @@
+项目地址
+
+https://github.com/ESX-Org/esx_phone
+
+安装命令<pre><code>fvm install --save --folder=esx esx-org/esx_phone</code></pre>启动命令<pre><code>start esx_phone</code></pre>
