@@ -4,6 +4,4 @@
 角色资金账户运行正常，有现金和两个银行账户
 
 此外请执行一个log的操作，请执行形如以下内容的操作<pre><code>/root/fxserver/server/run.sh +exec server.cfg >./fxlog.log
-</code></pre>
-
-如有任何报错信息，请检查你的配置。
+</code></pre>然后打开fxlog.log检测，如有任何报错信息，请检查你的配置是否有问题。在早期先行排除配置错误十分重要。
