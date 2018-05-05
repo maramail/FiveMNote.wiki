@@ -9,6 +9,9 @@
 * [[阶段小结]]
 
 **正确游戏的基本配置**
+* [[esx_menu]]
+* [[esx_phone]]
+
 
 **常用翻译文件**
-*[[es_extended汉化]]
+* [[es_extended汉化]]
