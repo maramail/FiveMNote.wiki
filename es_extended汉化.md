@@ -1,3 +1,4 @@
+```
 Locales['en'] = {
   ['inventory'] = '装备',
   ['use'] = '使用',
@@ -134,3 +135,4 @@ Locales['en'] = {
   ['gadget_nightvision'] = 'night vision',
   ['gadget_parachute'] = 'parachute',
 }
+```
