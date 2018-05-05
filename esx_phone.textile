@@ -2,4 +2,4 @@
 
 https://github.com/ESX-Org/esx_phone
 
-安装命令<pre><code>fvm install --save --folder=esx esx-org/esx_phone</code></pre>，然后导入项目中的数据库文件esx_phone.sql。启动命令<pre><code>start esx_phone</code></pre>
+安装命令<pre><code>fvm install --save --folder=esx esx-org/esx_phone</code></pre>然后导入项目中的数据库文件esx_phone.sql。启动命令<pre><code>start esx_phone</code></pre>
