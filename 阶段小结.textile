@@ -1,0 +1,9 @@
+现在我们的服务器配置应该有以下的功能
+
+角色位置可以保存
+角色资金账户运行正常，有现金和两个银行账户
+
+此外请执行一个log的操作，请执行形如以下内容的操作<pre><code>/root/fxserver/server/run.sh +exec server.cfg >./fxlog.log
+</code></pre>
+
+如有任何报错信息，请检查你的配置。
