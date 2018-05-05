@@ -1,5 +1,5 @@
 ```
-Locales['en'] = {
+Locales['zh_cn'] = {
   ['inventory'] = '装备',
   ['use'] = '使用',
   ['give'] = '给与',
