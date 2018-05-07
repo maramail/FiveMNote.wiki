@@ -17,7 +17,8 @@ fvm install esx-org/async
 <pre><code>start async</code></pre>
 
 **安装MySQL Async Library**
-
+（如需使用FiveM-MySQL，一个C#的连接库，请转到下面FiveM-MySQL段。）
+项目地址https://github.com/brouznouf/fivem-mysql-async
 下载mysql-async并上传到/server-data/resources下，确保目录名为mysql-async。然后在服务器配置文件顶部加入这句（请自行修改数据库名、用户名、密码）：<pre><code> set mysql_connection_string "server=127.0.0.1;database=essentialmode;userid=root;password=YourPassword"
 </code></pre>。并在下面加入：<pre><code>start mysql-async</code></pre><pre><code>start esplugin_mysql</code></pre>
 
