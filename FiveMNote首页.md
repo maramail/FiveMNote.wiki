@@ -15,6 +15,3 @@
 * [[esx_menu]]
 * [[esx_phone]]
 
-
-**常用翻译文件**
-* [[es_extended汉化]]
