@@ -1,1 +1,1 @@
-Welcome to the FiveMNote wiki!
+[[入口|FiveMNote首页]]
